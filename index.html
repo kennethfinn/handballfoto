@@ -51,8 +51,8 @@ a:focus-visible { outline: 3px solid white; outline-offset: 5px; }
   header img { width: min(100%, 500px); }
   .photo {
     position: relative; inset: auto; width: 100%; height: auto; margin: .75rem 0 0; z-index: auto;
-    -webkit-mask-image: linear-gradient(to bottom, #000 82%, transparent 100%);
-    mask-image: linear-gradient(to bottom, #000 82%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 18%, #000 82%, transparent 100%);
+    mask-image: linear-gradient(to bottom, transparent 0%, #000 18%, #000 82%, transparent 100%);
   }
   main::before { display: none; }
   section { align-self: stretch; padding: 2rem 1.45rem 0; }
