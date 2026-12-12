@@ -1,0 +1,9 @@
+name = "handballfoto-front"
+compatibility_date = "2026-12-12"
+
+[build]
+command = "mkdir -p dist/galleri && cp index.html 404.html favicon*.png favicon.ico handballfoto-og.jpg dist/ && cp galleri/index.html dist/galleri/"
+
+[assets]
+directory = "./dist"
+not_found_handling = "404-page"

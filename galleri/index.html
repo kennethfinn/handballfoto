@@ -40,7 +40,7 @@ header img { display: block; width: min(245px, 67vw); height: auto; }
 <p><a href="mailto:kenneth@mcdowell.no">Ta kontakt med Kenneth</a> og oppgi hvilket bilde det gjelder, hvem som skal bruke det og hvor det skal publiseres.</p>
 <label class="accept"><input id="accept-terms" type="checkbox" autocomplete="off"><span>jeg godtar disse betingelsene for bruk av bilder fra handballfoto.no</span></label>
 <button class="open" type="button" disabled>Åpne galleriet</button>
-<footer>DoWell Photo · handballfoto.no · <a class="nhf-link" href="https://handballfoto-gallery.kenneth-846.workers.dev/nhf" aria-label="Logg inn for Norges Håndballforbund">NHF-innlogging</a> · <a class="nhf-link" href="https://handballfoto-gallery.kenneth-846.workers.dev/admin" aria-label="Logg inn som administrator">Admin</a></footer>
+<footer>DoWell Photo · handballfoto.no · <a class="nhf-link" href="https://galleri.handballfoto.no/nhf" aria-label="Logg inn for Norges Håndballforbund">NHF-innlogging</a> · <a class="nhf-link" href="https://galleri.handballfoto.no/admin" aria-label="Logg inn som administrator">Admin</a></footer>
 </main>
 <script>
 const acceptance = document.getElementById('accept-terms');
@@ -52,7 +52,7 @@ acceptance.addEventListener('change', updateGalleryButton);
 window.addEventListener('pageshow', updateGalleryButton);
 updateGalleryButton();
 openGallery.addEventListener('click', () => {
-  if (acceptance.checked) window.location.assign('https://handballfoto-gallery.kenneth-846.workers.dev/');
+  if (acceptance.checked) window.location.assign('https://galleri.handballfoto.no/');
 });
 </script>
 </body>
