@@ -14,6 +14,11 @@ h1 { font-size: clamp(2.8rem,8vw,4.5rem); line-height: 1.05; letter-spacing: -.0
 h2 { font-size: 1.2rem; margin: 1.6rem 0 .25rem; }
 p { margin: 0 0 .8rem; }
 .open { display: inline-block; margin-top: 1rem; padding: .75rem 1.3rem; border-radius: .5rem; background: #e4e4e8; color: #14151b; font-weight: 640; text-decoration: none; }
+.accept { display: flex; align-items: baseline; gap: .6rem; margin-top: 1.4rem; cursor: pointer; }
+.accept input { flex: none; width: 1.15rem; height: 1.15rem; margin: 0; align-self: flex-start; margin-top: .2rem; }
+button.open { border: 0; font-family: inherit; font-size: inherit; line-height: inherit; cursor: pointer; }
+.open:disabled { opacity: .5; cursor: default; }
+.open:focus-visible, .accept input:focus-visible { outline: 3px solid white; outline-offset: 4px; }
 </style>
 </head>
 <body>
@@ -27,7 +32,21 @@ p { margin: 0 0 .8rem; }
 <p>En samarbeidspartner, sponsor eller redaksjon som vil bruke bildene til egne formål, trenger en egen avtale med fotografen. Avklar dette før du gir bildefiler videre.</p>
 <h2>Ønsker du å bruke et bilde på en ny måte?</h2>
 <p><a href="mailto:kenneth@mcdowell.no">Ta kontakt med Kenneth</a> og oppgi hvilket bilde det gjelder, hvem som skal bruke det og hvor det skal publiseres.</p>
-<a class="open" href="https://handballfoto-gallery.kenneth-846.workers.dev/">Åpne galleriet</a>
+<label class="accept"><input id="accept-terms" type="checkbox" autocomplete="off"><span>jeg godtar disse betingelsene for bruk av bilder fra handballfoto.no</span></label>
+<button class="open" type="button" disabled>Åpne galleriet</button>
 </main>
+<script>
+const acceptance = document.getElementById('accept-terms');
+const openGallery = document.querySelector('button.open');
+function updateGalleryButton() {
+  openGallery.disabled = !acceptance.checked;
+}
+acceptance.addEventListener('change', updateGalleryButton);
+window.addEventListener('pageshow', updateGalleryButton);
+updateGalleryButton();
+openGallery.addEventListener('click', () => {
+  if (acceptance.checked) window.location.assign('https://handballfoto-gallery.kenneth-846.workers.dev/');
+});
+</script>
 </body>
 </html>
