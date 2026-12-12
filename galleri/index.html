@@ -19,6 +19,8 @@ p { margin: 0 0 .8rem; }
 button.open { border: 0; font-family: inherit; font-size: inherit; line-height: inherit; cursor: pointer; }
 .open:disabled { opacity: .5; cursor: default; }
 .open:focus-visible, .accept input:focus-visible { outline: 3px solid white; outline-offset: 4px; }
+footer { margin-top: 32px; color: #8490a5; font-size: 12px; }
+footer .nhf-link { color: inherit; display: inline-block; padding: .35em 0; text-underline-offset: .2em; }
 </style>
 </head>
 <body>
@@ -34,6 +36,7 @@ button.open { border: 0; font-family: inherit; font-size: inherit; line-height: 
 <p><a href="mailto:kenneth@mcdowell.no">Ta kontakt med Kenneth</a> og oppgi hvilket bilde det gjelder, hvem som skal bruke det og hvor det skal publiseres.</p>
 <label class="accept"><input id="accept-terms" type="checkbox" autocomplete="off"><span>jeg godtar disse betingelsene for bruk av bilder fra handballfoto.no</span></label>
 <button class="open" type="button" disabled>Åpne galleriet</button>
+<footer>DoWell Photo · handballfoto.no · <a class="nhf-link" href="https://handballfoto-gallery.kenneth-846.workers.dev/nhf" aria-label="Logg inn for Norges Håndballforbund">NHF-innlogging</a></footer>
 </main>
 <script>
 const acceptance = document.getElementById('accept-terms');
