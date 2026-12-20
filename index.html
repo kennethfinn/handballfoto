@@ -114,7 +114,7 @@ header img {max-width:100%}
   const saved=/(?:^|;\s*)__Secure-hf_lang=([\w-]+)(?:;|$)/.exec(document.cookie)?.[1];
   const locale=(navigator.language||"nb").toLowerCase();
   const pref=/^pt-br(?:-|$)/.test(locale)?"pt-BR":locale.split("-")[0];
-  render(codes.includes(saved)?saved:codes.includes(pref)?pref:["nn","no"].includes(pref)?"nb":"en");
+  render(codes.includes(saved)?saved:codes.includes(pref)?pref:["nn","no","sv","da"].includes(pref)?"nb":"en");
  }
  picker.addEventListener("click",event=>{
   const b=event.target.closest("button");
